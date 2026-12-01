@@ -14,18 +14,18 @@
     "db:migrate": "drizzle-kit migrate"
   },
   "dependencies": {
-    "@electric-sql/pglite": "^0.5.16",
+    "@electric-sql/pglite": "^0.6.1",
     "@fontsource-variable/anek-latin": "^5.3.0",
     "@opentelemetry/api": "^1.9.1",
     "@vercel/analytics": "^2.0.1",
     "@vercel/otel": "^2.3.0",
-    "better-auth": "^1.7.25",
+    "better-auth": "^1.7.28",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.4",
     "idb-keyval": "^6.3.0",
     "motion": "^14.14.0",
     "next": "16.4.6",
-    "next-intl": "^4.15.1",
+    "next-intl": "^4.16.2",
     "onnxruntime-web": "^1.31.1",
     "pg": "^8.23.1",
     "react": "19.3.1",
@@ -36,7 +36,7 @@
   "devDependencies": {
     "@playwright/test": "^1.65.1",
     "@tailwindcss/turbopack": "4.3.5",
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.7",
     "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
@@ -45,6 +45,6 @@
     "eslint-config-next": "16.4.6",
     "tailwindcss": "4.3.5",
     "typescript": "^5",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
